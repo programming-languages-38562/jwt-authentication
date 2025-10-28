@@ -1,0 +1,220 @@
+2025-10-19 00:24:29,307 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 00:24:29,308 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 00:24:29,315 [INFO]  * Restarting with stat
+2025-10-19 00:24:31,078 [WARNING]  * Debugger is active!
+2025-10-19 00:24:31,094 [INFO]  * Debugger PIN: 311-512-146
+2025-10-19 00:27:10,978 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 00:27:10,978 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 00:27:10,983 [INFO]  * Restarting with stat
+2025-10-19 00:27:12,750 [WARNING]  * Debugger is active!
+2025-10-19 00:27:12,779 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 00:29:28,633 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:28] code 400, message Bad request version ('\x8d\x19¦\x92@pÀæ³ºåÕö\x83\x02,x~\x8cr%')
+2025-10-19 00:29:28,641 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:28] code 400, message Bad request version ('*')
+2025-10-19 00:29:28,662 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:28] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03W\x94ihYnÍ\x07øë\x1bÅÔz!´5rVî¼Ò\x88\x01Ô\x1eCÐ\x06¼\x0b* [0m" 400 -
+2025-10-19 00:29:28,661 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:28] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03¡Ð91À,\x1bi\x17&¢¨\x1ezßµÇVÅ@\x1fqéº9ÿiPYÔI\x8b ÃMÄÖ!së\x9eö£ô0ä\x88\x0bZ\x82Ë\x83þ\x9eQ\x90\x15·\x05£§\x0c¢ý¯\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85ÚÚ\x00\x00Di\x00\x05\x00\x03\x02h2ÿ\x01\x00\x01\x00\x00#\x00\x00\x00\x12\x00\x00þ\x0d\x00ú\x00\x00\x01\x00\x01\x17\x00 5|6\x16æõ\x9fºØ$<S·\x00»ïüzbíÜ)\x17TÉ\x9d ÉÓóº>\x00Ðá\x00Xq.ÉÚ3KKW\x89-tõþÊüÖá\x1d`Ã$Jì\x8e\x8bP­\x1a´h\x96¨6\x8fZVÄC/k}höN­j'³¨?\x19Fa\\£Xþ\x93öÞ²ìÕE¿5o¿j:\x92Ë\x03GÊ]þ='*\x12\x18"/©Yu\x1f\x8d\x19¦\x92@pÀæ³ºåÕö\x83\x02,x~\x8cr%[0m" 400 -
+2025-10-19 00:29:28,709 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:28] code 400, message Bad request version ('\x8a\x8a\x00\x00\x00')
+2025-10-19 00:29:28,709 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:28] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03±\x9caë²xi\x97>óU.\x97ù½\x08õõ%¡ Üg\x16º\x8fä¯ñ¡ëH ³\x97 þ\x14\x9f\x06\x0b\x09ËÍ\x17U#Þ\x84æª\x02¤)Ä«ÍÂÁéi¦¦Ù{\x00 jj\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85\x8a\x8a\x00\x00\x00[0m" 400 -
+2025-10-19 00:29:28,991 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:28] code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00#\x00\x00ÿ\x01\x00\x01\x00\x00')
+2025-10-19 00:29:28,991 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:28] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03ÚÊ"U7R6e\x1f¦p.í:í2\x82qç\x9f«\x7f­¸Y°E\x06Ê¯\x1c\x84 vßØ\x87\x9aÂø¬à¡;gäV)\x7fõp\x84\x82¯Ñ\x92\x1d ïÇu¸eC©\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Eêê\x00\x00\x00\x17\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00#\x00\x00ÿ\x01\x00\x01\x00\x00[0m" 400 -
+2025-10-19 00:29:28,999 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:28] code 400, message Bad request version ("Ä¬y\x88DTJr\x82¦a°'\x137¹")
+2025-10-19 00:29:29,014 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:29] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03Ã³\x15f|\x0eÍL\x1bÞ\x1e.VÔ\x91\x08\x10è¨¯U%>\x1fÖµf=¤àÐ# ÷z\x8a[Å¨\x81ô.\x16g\x8a\x15\x96\x99nê+RRN\x1a}\x9d\x95m\x9fU$q\x15G\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85::\x00\x00þ\x0d\x00ú\x00\x00\x01\x00\x01\x16\x00 B©3ÏOß5R¹n FÌ²{îx\x00a}Ü\x9aí\x0bDC °\x18F×\x1a\x00Ð~$ö\x05Î\x9dç\x9fIÂîï]\x1aïñ\x9bhÇÝ\x83ëù\x126¸n\x08ü\x1dx\x05\x7f\x06¤æ#\x09Ô\\O6 \x8e úµ\x98âÈkc\x0dá¹´Ün]s9Ki\x8d\x00 b\x0b=\x99½ø?¼y\x08~ý7ÝM°\x8eO°¾\x91,YäyÌSëHo\x92\x15Ã'¶¯+%íñß\x0d4ç½ýÆN\x1aðµ*\x04G7ñç!~\x96\x0f\x82Ð6I\x88wO5µ¼\x0bÞÝt¾íò½Ì7--ÃÄÅÍF\x90\x10 \x07B¶\x87\x05´ìak¡È\x1d\x81RU\x1cÍ\x93\x9e\x1c=ÆðÅç«\x94ãâ\x15¡\x9eL¶\x99×W\x0ei/*\x1bY\x89mÿÚ©6P\x17\x00#\x00\x00\x00\x17\x00\x00\x003\x04ï\x04ízz\x00\x01\x00\x11ì\x04ÀÞE\x0bVV1\x8bU\x8e"g^\x17¹\x9e¶@\x87!ç\x09\x88É&úe'Ê\x85\x86!ä#\x0c\x09f_ZT\\{\x19ÇÖ+\x9f\x96#\x1aÆi¤\x89vÌÄd|×vöëF\x87°\x9fí×¯\\6\x88¦k\x84Ep\x0e\x14«º\x1eÄ¬y\x88DTJr\x82¦a°'\x137¹[0m" 400 -
+2025-10-19 00:29:29,026 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:29:29] code 400, message Bad request version ('localhost\x00\x12\x00\x00ÿ\x01\x00\x01\x00Di\x00\x05\x00\x03\x02h2\x00')
+2025-10-19 00:29:29,026 [INFO] 127.0.0.1 - - [19/Oct/2025 00:29:29] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03ü2\x03q;Õâ\x01Å»Î.¥å4séÍ*±\x06V÷AÍ·ò\x00\x118à\x15 \x97»Ý\x90øU§lwÇ<Rµ\x10ì\x1b³´_\x06mX¬Â³5r¼Ù»·\x9e\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x0b\x00\x02\x01\x00\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhost\x00\x12\x00\x00ÿ\x01\x00\x01\x00Di\x00\x05\x00\x03\x02h2\x00[0m" 400 -
+2025-10-19 00:32:22,055 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:32:22] code 400, message Bad request version ('À\x13À')
+2025-10-19 00:32:22,055 [INFO] 127.0.0.1 - - [19/Oct/2025 00:32:22] "[31m[1m\x16\x03\x01\x00ó\x01\x00\x00ï\x03\x03º£(\\®ÌÎiXÉÊ½?ÿ\x12µµuc©Û©õk\x9a+\x9dFÜò\x1b\x09 ÁH&z4¤\x18¿\x07e¡\x07¢ü\x144\x16ä¢:®ö«f\x8d\x86,ð\x84Ñi\x10\x00$\x13\x01\x13\x02\x13\x03À/À+À0À,À'Ì©Ì¨À\x09À\x13À[0m" 400 -
+2025-10-19 00:34:12,176 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 00:34:12,176 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 00:34:12,182 [INFO]  * Restarting with stat
+2025-10-19 00:34:13,680 [WARNING]  * Debugger is active!
+2025-10-19 00:34:13,697 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 00:36:00,887 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 00:36:00,887 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 00:36:00,892 [INFO]  * Restarting with stat
+2025-10-19 00:36:02,366 [WARNING]  * Debugger is active!
+2025-10-19 00:36:02,377 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 00:38:09,773 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 00:38:09,774 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 00:38:09,777 [INFO]  * Restarting with stat
+2025-10-19 00:38:11,142 [WARNING]  * Debugger is active!
+2025-10-19 00:38:11,150 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 00:38:35,027 [INFO] 127.0.0.1 - - [19/Oct/2025 00:38:35] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-19 00:38:35,364 [INFO] 127.0.0.1 - - [19/Oct/2025 00:38:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-19 00:43:22,751 [INFO] 127.0.0.1 - - [19/Oct/2025 00:43:22] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-19 00:48:29,981 [INFO] File saved: uploads/6fbae549c57c4fba9a9dc932ca0f659f\43fd18bbebc847888e1e02dcdbe1fb8e_me_fr_this_year.jpg
+2025-10-19 00:48:30,046 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:30] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 00:48:42,386 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('(Úk\x04\x9e\\')
+2025-10-19 00:48:42,397 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03¦»C0æ r\x1d8à9\x9dZe¬×©À.ï 6\x8ee\x83Ë\x1bå\x1bË0ò èòãWP!\x93ßÉe\x90ÌXé\x1d\x1eÁèúHÏ©\x83û¾b\x83x\x9d<í¶\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eúú\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00þ\x0d\x00Ú\x00\x00\x01\x00\x01ò\x00 e\x10\x83V;_¬\x84\x19A¯\x1aº\x0b¿\x857ÈSÛ·\x88ËCÏ5Å\x10Ú\x92\x85s\x00°U¼pÑ\x1fù\x08&,Â\x08\x04¤\x8c(z¯ùÜE\x11ßmõ\x90ðêíÖªå­g¸A\x96\x16m»|â\x0c:¿\x83´\x1e5ñ%sí\x11µ\x90kÕK})\x18á\x9c\x8a\x13l\x8bÒâkù\x9bÐ\x1d\x98á5CÍê\x94\x1c\x9a¿\x9dåý\x12\x18\x935Ü\x0f\x9aI\x1c(Úk\x04\x9e\\[0m" 400 -
+2025-10-19 00:48:42,401 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('\x02h2\x08http/1.1\x00+\x00\x07\x06')
+2025-10-19 00:48:42,401 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03'n&¹\x1e\x95\x0fX\x9c{\x0eÀ£\\¾Ðµ¹\x15½Ò\x08ý8ù\x04Li\x954íT §\x9dª\x0elÑÅï-­S\\'«¸\x08\x94µüó'½Ý±AvkÖ\x1fûÑ\x19\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eºº\x00\x00\x00\x12\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00+\x00\x07\x06[0m" 400 -
+2025-10-19 00:48:42,457 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('localhost\x00')
+2025-10-19 00:48:42,457 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x036êæ\x88h\x8e\x8a+>¼6\x8fÄ¸\x09\x9a1\x18\x1en\x10\x95\x0c+~\x12g"zÊÚ\x93 ð2¥³\x8aF\x8a\x08ËUJÈ\x1d\x91»Ì\x9f¥\x12l#\x12ijá/K\x86ËKÅ¯\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Eªª\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1ÿ\x01\x00\x01\x00\x00-\x00\x02\x01\x01\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhost\x00[0m" 400 -
+2025-10-19 00:48:42,731 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x12\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00+\x00\x07\x06úú\x03\x04\x03\x03\x003\x04ï\x04í')
+2025-10-19 00:48:42,738 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03ÞÀwµÙ\x80p\x87¡Q\x99R\x03]Vï\x09Û-s\x1dLÔ³¬\x9f+Ó\x1e\x99Ó\x03 m\x05kC76`Ê>·é=vßÅ\x1c¤\x19{.Ï\x94ZBWºà¦6´}ô\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85úú\x00\x00\x00-\x00\x02\x01\x01ÿ\x01\x00\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhostþ\x0d\x00ú\x00\x00\x01\x00\x01p\x00 ¨\x00\x00\x02i|r{.¼Ó¯/Ý©]!Q\x0fÖOG-¼\x1a\x88}\x98=\x89\x9e\x0b\x00Ð´\x95\x82#Èô­`WL=Ó\x9cx>¸\x1b·£ñ\x86¯Äk«DË²>\x18Õ¢<GR´¨)Á\x13DH"\x11§}ß­êFúJ\x9f_\x06\x12\x16YZ\x11D´Õ6<\x0e¥j$Á\x1d\x9c\x10KmÏmr°\x90\x12¢=\x01üË;\x04-\x8c({ëx{\x8b­PbÐ\x0dá½ÛkMën1±¥gA\x1a\x1fÚFl?¥õ%Ë\x13VÅFù\x86\x95¶¾jýá\x9fdêÌâc\x7fV=\x1dïÜz3\x80×#¯²ÿ\x08¯\x97<\x0e<×e\x8c=àÝÚü\x99\x16¦ü:\x0f÷8g0s\x08]\x9cÑm°½Æ\x9bÎÄ¿4\x13aw|NÝÐ\x87-\x91ve\x90\x06\x91\x00\x17\x00\x00\x00\x0b\x00\x02\x01\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x12\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00+\x00\x07\x06úú\x03\x04\x03\x03\x003\x04ï\x04í[0m" 400 -
+2025-10-19 00:48:42,741 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('"\x1a\x9aîQ')
+2025-10-19 00:48:42,744 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03\x16\x98ä'oIÞß|)ýl^¤bÐ\\ñ¶W1\x0f\x88Ú\x14~èl\x17\x85AÖ ÛùÜ\x8fÝlï0uIª/î0þ\x8f_et×û\x90Õ`ñÀn\x1dC\x80Gæ\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥\x1a\x1a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06JJ\x03\x04\x03\x03\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04ÀÍ\x10\x0d\x04\x9b.¾è4Î4\x01ØxÈ`W³\x16I\x1d%»Àè\x99\x9cô\x06_èÀA0`2«X\x10¨;\x1br\x88aºL\x13R«¶\x10U\x1f\x9d6\x03"\x92©$û¦éÈ\x10\x8aâ\x1aÒc\x06\x06æ\x09È§jíq«Ccr7ÙÅ\x0fÂÊC\x096Ä²»\x9b¼¥d;\x9dõSGe\x10»\x0fÔk6\x09a\x99\x9bUzÒqòðo\x9a\x99J2öN}Å\x97ãj\x1e%ó\x17úÃp<Ç\x95Ök°\\©ZÜEÀ§0`\x86t \x9f8.ÍH3i¼£ÞÉ!é\x8a\x1e\x95«qxè\x0c\\,\x0bU¦ÂCã{\x92y\x87À\x9c­³ø\x85\x00S½ä\x99\x0c|ëaE\x84\x83qä,<À'½\x92<â)Çsæ\x09"\x1a\x9aîQ[0m" 400 -
+2025-10-19 00:48:42,776 [ERROR] 127.0.0.1 - - [19/Oct/2025 00:48:42] code 400, message Bad request version ('M¼H\x8f:!ý¼ñ´;\x02\x8f\x7fñà\x98í¬ì\x98')
+2025-10-19 00:48:42,776 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:42] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03èl5îO\x7fêan®\x95\x94\x19Ú\x9fµÄº\x8ar9¿\x9f¶\x83i\x1ftäçs\x01 7K®ÿFµä\x0cM¼H\x8f:!ý¼ñ´;\x02\x8f\x7fñà\x98í¬ì\x98[0m" 400 -
+2025-10-19 00:48:48,067 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:48] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-19 00:48:50,092 [INFO] 127.0.0.1 - - [19/Oct/2025 00:48:50] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-19 00:50:27,963 [INFO] 127.0.0.1 - - [19/Oct/2025 00:50:27] "[33mGET / HTTP/1.1[0m" 404 -
+2025-10-19 00:54:34,588 [INFO] 127.0.0.1 - - [19/Oct/2025 00:54:34] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-10-19 00:54:54,391 [INFO] File saved: uploads/48bfc73ff9164c00bec884c44ac78f6d\a831989336bc450abac0986e92484125_I_Love_Taylor_Swift.jpg
+2025-10-19 00:54:54,422 [INFO] 127.0.0.1 - - [19/Oct/2025 00:54:54] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 00:56:07,388 [INFO] 127.0.0.1 - - [19/Oct/2025 00:56:07] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-19 00:56:14,701 [INFO] File saved: uploads/daf0ba4bdc3c428e985393018aecec19\8f36907cbb54423198a2f1c0dea0c380_taytay.jpg
+2025-10-19 00:56:14,704 [INFO] 127.0.0.1 - - [19/Oct/2025 00:56:14] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 00:56:49,391 [INFO] 127.0.0.1 - - [19/Oct/2025 00:56:49] "GET /file/1 HTTP/1.1" 200 -
+2025-10-19 00:57:04,081 [INFO] 127.0.0.1 - - [19/Oct/2025 00:57:04] "GET /file/2 HTTP/1.1" 200 -
+2025-10-19 00:57:15,193 [INFO] 127.0.0.1 - - [19/Oct/2025 00:57:15] "GET /file/3 HTTP/1.1" 200 -
+2025-10-19 01:06:50,465 [INFO] File saved: uploads\e91b145c4cf24b55b4945400a314733b_me_making_whispers_at_2am.jpg
+2025-10-19 01:06:50,713 [INFO] File updated: ID=1
+2025-10-19 01:06:50,725 [INFO] 127.0.0.1 - - [19/Oct/2025 01:06:50] "PUT /file/1 HTTP/1.1" 200 -
+2025-10-19 01:07:28,757 [INFO] 127.0.0.1 - - [19/Oct/2025 01:07:28] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:07:42,164 [INFO] 127.0.0.1 - - [19/Oct/2025 01:07:42] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:07:52,390 [INFO] 127.0.0.1 - - [19/Oct/2025 01:07:52] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:09:47,193 [INFO] 127.0.0.1 - - [19/Oct/2025 01:09:47] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:13:00,890 [INFO] 127.0.0.1 - - [19/Oct/2025 01:13:00] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:13:27,483 [INFO] 127.0.0.1 - - [19/Oct/2025 01:13:27] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:14:59,375 [INFO] 127.0.0.1 - - [19/Oct/2025 01:14:59] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:15:19,771 [INFO] 127.0.0.1 - - [19/Oct/2025 01:15:19] "[31m[1mDELETE /file/1 HTTP/1.1[0m" 405 -
+2025-10-19 01:15:44,488 [INFO] 127.0.0.1 - - [19/Oct/2025 01:15:44] "GET /file/1 HTTP/1.1" 200 -
+2025-10-19 01:16:35,675 [INFO]  * Detected change in 'C:\\Users\\matal\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-19 01:16:36,041 [INFO]  * Detected change in 'C:\\Users\\matal\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-19 01:16:36,140 [INFO]  * Detected change in 'C:\\Users\\matal\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-19 01:16:36,194 [INFO]  * Detected change in 'C:\\Users\\matal\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-19 01:16:36,204 [INFO]  * Detected change in 'C:\\Users\\matal\\file-upload\\controllers\\file_controller.py', reloading
+2025-10-19 01:16:43,543 [INFO]  * Restarting with stat
+2025-10-19 01:16:43,623 [INFO]  * Restarting with stat
+2025-10-19 01:16:43,628 [INFO]  * Restarting with stat
+2025-10-19 01:16:43,662 [INFO]  * Restarting with stat
+2025-10-19 01:16:46,319 [INFO]  * Restarting with stat
+2025-10-19 01:17:02,086 [WARNING]  * Debugger is active!
+2025-10-19 01:17:02,083 [WARNING]  * Debugger is active!
+2025-10-19 01:17:02,083 [WARNING]  * Debugger is active!
+2025-10-19 01:17:02,154 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 01:17:02,155 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 01:17:02,156 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 01:17:02,158 [INFO]  * Debugger PIN: 384-618-670
+2025-10-19 01:17:03,776 [WARNING]  * Debugger is active!
+2025-10-19 01:17:03,786 [INFO]  * Debugger PIN: 311-512-146
+2025-10-19 01:17:04,898 [INFO] 127.0.0.1 - - [19/Oct/2025 01:17:04] "DELETE /file/1 HTTP/1.1" 200 -
+2025-10-19 01:41:34,262 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad request version ('ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E**\x00\x00\x00-\x00\x02\x01\x01\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03Di\x00\x05\x00\x03\x02h2\x00')
+2025-10-19 01:41:34,279 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03\x0b~ÆåÈ\x10\x953\x08\x07¬kR\x0bY#\x1c\x01º\x14!4UX±uÄ\x1f¸o>  ¶\x04"bé0±{@«\x983\x9aA$af©å?\x07F3\x9b;\x18ª_Ö\x88¿\x95\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E**\x00\x00\x00-\x00\x02\x01\x01\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03Di\x00\x05\x00\x03\x02h2\x00[0m" 400 -
+2025-10-19 01:41:34,286 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad request version ('ûÔ%\x0f\x86')
+2025-10-19 01:41:34,302 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03\x05ö\x05OvÔ:ðW#ÎÍi\x9e10Ýu[Æ¦±{@?\x9a¼\x1fñ¬\x05Ú ûÔ%\x0f\x86[0m" 400 -
+2025-10-19 01:41:34,410 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad request version ('Ì\x12')
+2025-10-19 01:41:34,411 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03ç3æS0SôÄÖ\x9b\x0e¬ewþ3N²¹9\x8a×¼þ¹/Z\x8a(Ê\x05¬ u\x1cÐ\x10ª²]Ò:îÖË÷\x13¾Xá\x9e\x98>\x95¦0:ÊnQ$ÊCÙË\x00 úú\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥::\x00\x00\x00\x12\x00\x00\x003\x04ï\x04ízz\x00\x01\x00\x11ì\x04Àçñ\x9a=\x19AÚ\x05\x98\x9eE\x10º\x1a\x1eÛÌyCB B\x05ÊãÂ»Ò£¶´Deî'&Ó\x9c¬DºX#õJ\x1a¡`3ù\x89bÄ\x16fè\x8dYv\x9bb\x0cÌ\x12[0m" 400 -
+2025-10-19 01:41:34,610 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad request version ("+ý\x06\x04J\x12Îkæ\xadÅäI¹JI¤\x19\x91ÍJ«\x8bZÆoÖ\x8f\x10¨A\x9f\x9b[Î¥'æè\x16EW\xadN")
+2025-10-19 01:41:34,615 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03Ê°h@ËqEqð9\x1a´\x1d§B\x13Í\x05n\x9a\x07\x06p#ÅÇÏÛ\x82\x91{b \x87\x85-jXÝ\x7f\x15gØ{Ü\x17ë=\x93¦«ïÐ\x03?<©M\x00w7Õ\x8e&\x1c\x00 **\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥ZZ\x00\x00\x00\x12\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00+\x00\x07\x06\x8a\x8a\x03\x04\x03\x03\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04ÀyÉbyõ\x00\x82[AaÃÄ\x19\x85+ý\x06\x04J\x12Îkæ­ÅäI¹JI¤\x19\x91ÍJ«\x8bZÆoÖ\x8f\x10¨A\x9f\x9b[Î¥'æè\x16EW­N[0m" 400 -
+2025-10-19 01:41:34,616 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06²\x01\x00\x06®\x03\x03/«¼\x15=ª1ó¤\x17ß¢ëG\x80|úä\x87¼\x82À6\x18Z4ò\x80p³5\x01')
+2025-10-19 01:41:34,616 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03/«¼\x15=ª1ó¤\x17ß¢ëG\x80|úä\x87¼\x82À6\x18Z4ò\x80p³5\x01 \x03\x97\x88í?«\x94Ç\x82éÙ\x14ääL[0m" 400 -
+2025-10-19 01:41:34,763 [ERROR] 127.0.0.1 - - [19/Oct/2025 01:41:34] code 400, message Bad request version ('fÞ\x90\x02~Ç¸°\x84\x98z\x17wú\x087A')
+2025-10-19 01:41:34,774 [INFO] 127.0.0.1 - - [19/Oct/2025 01:41:34] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03Ø^!Êô´À¼:ÈÅ\x19\x0c\x96½{/\x96#\x7f«\x06C»\x15D\x0dóM¡\x9eÚ \x95m·½(å\x9cO¬N\x996\x86<;a(\x92KÉÕ<Un);M[×ßÞÅ\x00 ÚÚ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06EÚÚ\x00\x00\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04Àácb\x8f\x93º\x88æ+@ÇF¡DÌ\x86\x8bCEÒ±ò:¾ý\x91\x01N\x94ª\x00jKPº$\x957dÔ\x96º0åCµÀ!w³\x17Q\x00ÄYµ\x13za\x80Â¢¶"à&ÁR]ov\x10£ÂÎY\x98p8L;Ûpe0\x87\x10É\x8a\x8fr\x89\x8a®\x98#¾èÁZÀ)I3\x81¨B\x91æ\x94q1\x87TD\x80ÏR\x91ªEÚt4ë\x7f\x81lÆ\x0cÌµÃ§\x010K4ì%\x8a×ÑlàB\x0f$h\x05Ô¤uÚ0ÂÅ&\x06@ArÃ'S×Û\x11È1\x1bÏº¿ê\x98|\x9d¥\x12Gµ\x7f\x00ö:nFsõY0W\x8a}ye\x8eÿ\\$º©1eÚ£"9\x8a0\x0b\x90}¥\x09\x11!\x03lH\x06GLOz©#Â#oàù±ÀYKÕ(\x1f¾Õ\x0bés\x0fï\x8b|¶e«¯\\\x1c\x0e\x02m\x10Á_>ì5rÅ\x85ôõi\x05\x99\x0b"\x1cfÞ\x90\x02~Ç¸°\x84\x98z\x17wú\x087A[0m" 400 -
+2025-10-28 17:27:42,234 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 17:27:42,235 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 17:27:42,242 [INFO]  * Restarting with stat
+2025-10-28 17:27:44,170 [WARNING]  * Debugger is active!
+2025-10-28 17:27:44,183 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 17:30:04,726 [INFO] 127.0.0.1 - - [28/Oct/2025 17:30:04] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:30:52,461 [INFO] 127.0.0.1 - - [28/Oct/2025 17:30:52] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:34:30,472 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\app.py', reloading
+2025-10-28 17:34:30,759 [INFO]  * Restarting with stat
+2025-10-28 17:50:08,911 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 17:50:08,914 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 17:50:08,920 [INFO]  * Restarting with stat
+2025-10-28 17:50:10,477 [WARNING]  * Debugger is active!
+2025-10-28 17:50:10,493 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 17:51:56,434 [INFO] 127.0.0.1 - - [28/Oct/2025 17:51:56] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:52:07,432 [INFO] 127.0.0.1 - - [28/Oct/2025 17:52:07] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:54:58,207 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 17:54:58,211 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 17:54:58,216 [INFO]  * Restarting with stat
+2025-10-28 17:54:59,570 [WARNING]  * Debugger is active!
+2025-10-28 17:54:59,581 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 17:56:28,761 [INFO] 127.0.0.1 - - [28/Oct/2025 17:56:28] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:57:52,871 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\controllers\\auth_controller.py', reloading
+2025-10-28 17:57:53,079 [INFO]  * Restarting with stat
+2025-10-28 17:57:55,303 [WARNING]  * Debugger is active!
+2025-10-28 17:57:55,314 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 17:57:58,711 [INFO] 127.0.0.1 - - [28/Oct/2025 17:57:58] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 17:59:48,171 [INFO] 127.0.0.1 - - [28/Oct/2025 17:59:48] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:01:24,569 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\services\\file_service.py', reloading
+2025-10-28 18:01:24,815 [INFO]  * Restarting with stat
+2025-10-28 18:01:27,272 [WARNING]  * Debugger is active!
+2025-10-28 18:01:27,282 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:04:12,699 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 18:04:12,700 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 18:04:12,704 [INFO]  * Restarting with stat
+2025-10-28 18:04:14,034 [WARNING]  * Debugger is active!
+2025-10-28 18:04:14,042 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:06:14,152 [INFO] 127.0.0.1 - - [28/Oct/2025 18:06:14] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:06:16,128 [INFO] 127.0.0.1 - - [28/Oct/2025 18:06:16] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:06:17,087 [INFO] 127.0.0.1 - - [28/Oct/2025 18:06:17] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:08:28,321 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\controllers\\file_controller.py', reloading
+2025-10-28 18:08:28,363 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\controllers\\file_controller.py', reloading
+2025-10-28 18:08:28,597 [INFO]  * Restarting with stat
+2025-10-28 18:08:29,407 [INFO]  * Restarting with stat
+2025-10-28 18:08:31,707 [WARNING]  * Debugger is active!
+2025-10-28 18:08:31,710 [WARNING]  * Debugger is active!
+2025-10-28 18:08:31,718 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:08:31,723 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:08:57,660 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 18:08:57,661 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 18:08:57,664 [INFO]  * Restarting with stat
+2025-10-28 18:08:59,282 [WARNING]  * Debugger is active!
+2025-10-28 18:08:59,299 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:10:33,111 [INFO] 127.0.0.1 - - [28/Oct/2025 18:10:33] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:10:35,307 [INFO] 127.0.0.1 - - [28/Oct/2025 18:10:35] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:23:02,802 [ERROR] Internal server error during login for IP 127.0.0.1: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+Traceback (most recent call last):
+  File "C:\Users\matal\jwt-authentication\controllers\auth_controller.py", line 21, in login
+    data = request.get_json()
+  File "C:\Users\matal\jwt-authentication\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 604, in get_json
+    return self.on_json_loading_failed(None)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\matal\jwt-authentication\.venv\Lib\site-packages\flask\wrappers.py", line 214, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\matal\jwt-authentication\.venv\Lib\site-packages\werkzeug\wrappers\request.py", line 647, in on_json_loading_failed
+    raise UnsupportedMediaType(
+    ...<2 lines>...
+    )
+werkzeug.exceptions.UnsupportedMediaType: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+2025-10-28 18:23:02,950 [INFO] 127.0.0.1 - - [28/Oct/2025 18:23:02] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2025-10-28 18:25:03,139 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\app.py', reloading
+2025-10-28 18:25:03,171 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\app.py', reloading
+2025-10-28 18:25:03,250 [INFO]  * Detected change in 'C:\\Users\\matal\\jwt-authentication\\app.py', reloading
+2025-10-28 18:25:04,189 [INFO]  * Restarting with stat
+2025-10-28 18:25:04,205 [INFO]  * Restarting with stat
+2025-10-28 18:25:04,241 [INFO]  * Restarting with stat
+2025-10-28 18:25:07,468 [WARNING]  * Debugger is active!
+2025-10-28 18:25:07,468 [WARNING]  * Debugger is active!
+2025-10-28 18:25:07,469 [WARNING]  * Debugger is active!
+2025-10-28 18:25:07,485 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:25:07,491 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:25:07,492 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:26:32,825 [INFO] Successful login for user: admin from IP 127.0.0.1
+2025-10-28 18:26:32,827 [INFO] 127.0.0.1 - - [28/Oct/2025 18:26:32] "POST /login HTTP/1.1" 200 -
+2025-10-28 18:33:05,128 [INFO] 127.0.0.1 - - [28/Oct/2025 18:33:05] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:33:17,469 [INFO] 127.0.0.1 - - [28/Oct/2025 18:33:17] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:33:38,875 [INFO] 127.0.0.1 - - [28/Oct/2025 18:33:38] "[33mPOST /auth/login HTTP/1.1[0m" 404 -
+2025-10-28 18:33:59,281 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-28 18:33:59,284 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-28 18:33:59,287 [INFO]  * Restarting with stat
+2025-10-28 18:34:01,330 [WARNING]  * Debugger is active!
+2025-10-28 18:34:01,350 [INFO]  * Debugger PIN: 802-856-266
+2025-10-28 18:34:41,326 [INFO] Successful login for user: admin from IP 127.0.0.1
+2025-10-28 18:34:41,328 [INFO] 127.0.0.1 - - [28/Oct/2025 18:34:41] "POST /login HTTP/1.1" 200 -
+2025-10-28 18:35:01,175 [WARNING] Failed login attempt for user: baduser from IP 127.0.0.1
+2025-10-28 18:35:01,175 [INFO] 127.0.0.1 - - [28/Oct/2025 18:35:01] "[31m[1mPOST /login HTTP/1.1[0m" 401 -

@@ -1,0 +1,110 @@
+2025-10-18 11:28:33,106 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 11:28:33,107 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 11:28:33,108 [INFO]  * Restarting with stat
+2025-10-18 11:28:33,731 [WARNING]  * Debugger is active!
+2025-10-18 11:28:33,768 [INFO]  * Debugger PIN: 125-425-247
+2025-10-18 11:31:34,041 [INFO] 127.0.0.1 - - [18/Oct/2025 11:31:34] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 11:37:48,094 [INFO] 127.0.0.1 - - [18/Oct/2025 11:37:48] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 11:39:04,317 [INFO] 127.0.0.1 - - [18/Oct/2025 11:39:04] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-10-18 11:40:22,064 [INFO] File saved: uploads/252487abf6e14a39bfa40b72412da69e/1aec644281434ee2a219a2f2f8e3a5b1_23790439261-2.pdf
+2025-10-18 11:40:22,072 [INFO] 127.0.0.1 - - [18/Oct/2025 11:40:22] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-18 11:47:02,491 [INFO] 127.0.0.1 - - [18/Oct/2025 11:47:02] "GET /file/1 HTTP/1.1" 200 -
+2025-10-18 11:48:51,208 [ERROR] Update error: name 'app' is not defined
+2025-10-18 11:48:51,210 [INFO] 127.0.0.1 - - [18/Oct/2025 11:48:51] "[31m[1mPUT /file/1 HTTP/1.1[0m" 400 -
+2025-10-18 11:49:15,582 [ERROR] Update error: name 'app' is not defined
+2025-10-18 11:49:15,583 [INFO] 127.0.0.1 - - [18/Oct/2025 11:49:15] "[31m[1mPUT /file/1 HTTP/1.1[0m" 400 -
+2025-10-18 11:52:23,076 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/controllers/file_controller.py', reloading
+2025-10-18 11:52:23,477 [INFO]  * Restarting with stat
+2025-10-18 11:52:24,544 [WARNING]  * Debugger is active!
+2025-10-18 11:52:24,573 [INFO]  * Debugger PIN: 125-425-247
+2025-10-18 11:52:25,660 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/controllers/file_controller.py', reloading
+2025-10-18 11:52:25,849 [INFO]  * Restarting with stat
+2025-10-18 11:52:26,589 [WARNING]  * Debugger is active!
+2025-10-18 11:52:26,606 [INFO]  * Debugger PIN: 125-425-247
+2025-10-18 11:52:57,097 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-18 11:52:57,098 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-18 11:52:57,099 [INFO]  * Restarting with stat
+2025-10-18 11:52:57,766 [WARNING]  * Debugger is active!
+2025-10-18 11:52:57,788 [INFO]  * Debugger PIN: 125-425-247
+2025-10-18 11:53:08,816 [INFO] File saved: uploads/7d00800752d64e77bce7e5cb0a37a406_ERD_Dormitally.pdf
+2025-10-18 11:53:08,831 [INFO] File updated: ID=1
+2025-10-18 11:53:08,834 [INFO] 127.0.0.1 - - [18/Oct/2025 11:53:08] "PUT /file/1 HTTP/1.1" 200 -
+2025-10-18 11:53:41,896 [INFO] File deleted from storage: uploads/7d00800752d64e77bce7e5cb0a37a406_ERD_Dormitally.pdf
+2025-10-18 11:53:41,901 [INFO] Record deleted: ID=1
+2025-10-18 11:53:41,902 [INFO] 127.0.0.1 - - [18/Oct/2025 11:53:41] "DELETE /file/1 HTTP/1.1" 200 -
+2025-10-19 21:53:39,376 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-19 21:53:39,376 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-19 21:53:39,378 [INFO]  * Restarting with stat
+2025-10-19 21:53:39,891 [WARNING]  * Debugger is active!
+2025-10-19 21:53:39,924 [INFO]  * Debugger PIN: 820-901-174
+2025-10-19 22:00:48,564 [INFO] File saved: uploads/7f799bf24a634687a65c7b953243be31/90c1b158498d4b4783853be14fd6035b_ERD_Dormitally.pdf
+2025-10-19 22:00:48,570 [INFO] 127.0.0.1 - - [19/Oct/2025 22:00:48] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-19 22:09:16,689 [INFO] 127.0.0.1 - - [19/Oct/2025 22:09:16] "[33mGET /3 HTTP/1.1[0m" 404 -
+2025-10-19 22:09:48,774 [INFO] 127.0.0.1 - - [19/Oct/2025 22:09:48] "GET /file/3 HTTP/1.1" 200 -
+2025-10-19 22:10:14,576 [INFO] File saved: uploads/04a938cda90548a8bb5b55b271b5b2b1_23790439261.pdf
+2025-10-19 22:10:14,594 [INFO] File updated: ID=3
+2025-10-19 22:10:14,597 [INFO] 127.0.0.1 - - [19/Oct/2025 22:10:14] "PUT /file/3 HTTP/1.1" 200 -
+2025-10-19 22:10:28,744 [INFO] File deleted from storage: uploads/04a938cda90548a8bb5b55b271b5b2b1_23790439261.pdf
+2025-10-19 22:10:28,749 [INFO] Record deleted: ID=3
+2025-10-19 22:10:28,750 [INFO] 127.0.0.1 - - [19/Oct/2025 22:10:28] "DELETE /file/3 HTTP/1.1" 200 -
+2025-10-30 14:43:42,381 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-30 14:43:42,382 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-30 14:43:42,383 [INFO]  * Restarting with stat
+2025-10-30 14:43:43,002 [WARNING]  * Debugger is active!
+2025-10-30 14:43:43,036 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:45:10,604 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/app.py', reloading
+2025-10-30 14:45:10,876 [INFO]  * Restarting with stat
+2025-10-30 14:46:02,643 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-30 14:46:02,643 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-30 14:46:02,646 [INFO]  * Restarting with stat
+2025-10-30 14:46:03,177 [WARNING]  * Debugger is active!
+2025-10-30 14:46:03,195 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:46:25,448 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/app.py', reloading
+2025-10-30 14:46:25,667 [INFO]  * Restarting with stat
+2025-10-30 14:46:26,438 [WARNING]  * Debugger is active!
+2025-10-30 14:46:26,473 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:46:27,519 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/app.py', reloading
+2025-10-30 14:46:27,700 [INFO]  * Restarting with stat
+2025-10-30 14:46:28,374 [WARNING]  * Debugger is active!
+2025-10-30 14:46:28,394 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:46:39,526 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-30 14:46:39,526 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-30 14:47:39,099 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-30 14:47:39,099 [INFO] [33mPress CTRL+C to quit[0m
+2025-10-30 14:47:39,101 [INFO]  * Restarting with stat
+2025-10-30 14:47:39,755 [WARNING]  * Debugger is active!
+2025-10-30 14:47:39,777 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:48:49,220 [INFO] 127.0.0.1 - - [30/Oct/2025 14:48:49] "[31m[1mPOST /login HTTP/1.1[0m" 415 -
+2025-10-30 14:49:01,353 [INFO] 127.0.0.1 - - [30/Oct/2025 14:49:01] "[31m[1mPOST /login HTTP/1.1[0m" 415 -
+2025-10-30 14:50:54,899 [INFO] 127.0.0.1 - - [30/Oct/2025 14:50:54] "[31m[1mPOST /login HTTP/1.1[0m" 415 -
+2025-10-30 14:51:41,423 [INFO] Successful login for user: admin
+2025-10-30 14:51:41,424 [INFO] 127.0.0.1 - - [30/Oct/2025 14:51:41] "POST /login HTTP/1.1" 200 -
+2025-10-30 14:52:32,451 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/controllers/auth_controller.py', reloading
+2025-10-30 14:52:32,663 [INFO]  * Restarting with stat
+2025-10-30 14:52:33,821 [WARNING]  * Debugger is active!
+2025-10-30 14:52:33,836 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:52:37,912 [INFO]  * Detected change in '/Users/Zander/flask_file_upload_mvc/controllers/auth_controller.py', reloading
+2025-10-30 14:52:38,290 [INFO]  * Restarting with stat
+2025-10-30 14:52:38,940 [WARNING]  * Debugger is active!
+2025-10-30 14:52:38,958 [INFO]  * Debugger PIN: 820-901-174
+2025-10-30 14:57:09,956 [INFO] Successful login for user: zander
+2025-10-30 14:57:09,960 [INFO] 127.0.0.1 - - [30/Oct/2025 14:57:09] "POST /login HTTP/1.1" 200 -
+2025-10-30 14:58:03,175 [WARNING] Failed login attempt for user: zander
+2025-10-30 14:58:03,175 [INFO] 127.0.0.1 - - [30/Oct/2025 14:58:03] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-10-30 15:00:39,059 [INFO] File saved: uploads/c46cafea63d04260a1fa75b93596d34e/d31965e3bd2a4ccebe7ff24bd4ed9f95_ERD_Dormitally.pdf
+2025-10-30 15:00:39,071 [INFO] 127.0.0.1 - - [30/Oct/2025 15:00:39] "[35m[1mPOST /upload HTTP/1.1[0m" 201 -
+2025-10-30 15:01:33,801 [INFO] 127.0.0.1 - - [30/Oct/2025 15:01:33] "GET /file/5 HTTP/1.1" 200 -
+2025-10-30 15:01:39,525 [INFO] 127.0.0.1 - - [30/Oct/2025 15:01:39] "[33mGET /file/6 HTTP/1.1[0m" 404 -
+2025-10-30 15:02:39,355 [INFO] File saved: uploads/b6d734cd5425426290025e385be8f33d_Untitled_Diagram.drawio.png
+2025-10-30 15:02:39,372 [INFO] File updated: ID=5
+2025-10-30 15:02:39,374 [INFO] 127.0.0.1 - - [30/Oct/2025 15:02:39] "PUT /file/5 HTTP/1.1" 200 -
+2025-10-30 15:02:53,039 [INFO] File deleted from storage: uploads/b6d734cd5425426290025e385be8f33d_Untitled_Diagram.drawio.png
+2025-10-30 15:02:53,047 [INFO] Record deleted: ID=5
+2025-10-30 15:02:53,048 [INFO] 127.0.0.1 - - [30/Oct/2025 15:02:53] "DELETE /file/5 HTTP/1.1" 200 -
